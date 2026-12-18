@@ -49,3 +49,22 @@ print(add(1, 7))
 print(subtract(15,10))
 print(multiply(5,4))
 print(divide(10, 0))
+
+
+def calculate(a: float, b: float, operation: str) -> float:
+    """Выполняет математическую операцию над двумя числами."""
+    if operation == "+":
+        return add(a, b)
+    elif operation == "-":
+        return subtract(a, b)
+    elif operation == "*":
+        return multiply(a, b)
+    elif operation == "/":
+        return divide(a, b)
+    else:
+        raise ValueError(f"Неизвестная операция: {operation}")
+
+
+
+
+print(calculate(10,15,"*"))
